@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Crapless Bubble Craps</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<div class="machine">
+
+    <div class="top-display">
+        <div>Bankroll: $<span id="bankroll">5000</span></div>
+        <div>Point: <span id="point">None</span></div>
+        <div>Last Roll: <span id="lastRoll">-</span></div>
+        <div>Profit: $<span id="profit">0</span></div>
+    </div>
+
+    <div class="bubble">
+        <canvas id="diceCanvas"></canvas>
+    </div>
+
+    <div class="roll-history" id="rollHistory"></div>
+
+    <div class="table">
+
+        <button onclick="placeBet('pass')">Pass Line</button>
+        <button onclick="placeBet('come')">Come</button>
+        <button onclick="placeBet('field')">Field</button>
+        <button onclick="placeBet('hard6')">Hard 6</button>
+        <button onclick="placeBet('hard8')">Hard 8</button>
+
+        <button onclick="placeBet(2)">2</button>
+        <button onclick="placeBet(3)">3</button>
+        <button onclick="placeBet(4)">4</button>
+        <button onclick="placeBet(5)">5</button>
+        <button onclick="placeBet(6)">6</button>
+        <button onclick="placeBet(8)">8</button>
+        <button onclick="placeBet(9)">9</button>
+        <button onclick="placeBet(10)">10</button>
+        <button onclick="placeBet(11)">11</button>
+        <button onclick="placeBet(12)">12</button>
+
+    </div>
+
+    <div class="chip-tray">
+        <button onclick="selectChip(15)">$15</button>
+        <button onclick="selectChip(25)">$25</button>
+        <button onclick="selectChip(50)">$50</button>
+        <button onclick="selectChip(100)">$100</button>
+        <button onclick="selectChip(500)">$500</button>
+    </div>
+
+    <div class="controls">
+        <button class="roll" onclick="rollDice()">ROLL</button>
+        <button onclick="autoRoll()">AUTO</button>
+        <button onclick="resetGame()">RESET</button>
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="dice-animation.js"></script>
+
+</body>
+</html>

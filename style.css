@@ -1,0 +1,53 @@
+body {
+    background: #000;
+    color: #0ff;
+    font-family: Arial;
+    text-align: center;
+}
+
+.machine {
+    width: 95%;
+    margin: auto;
+}
+
+.top-display {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    border: 2px solid #0ff;
+}
+
+.bubble {
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    border: 3px solid #0ff;
+}
+
+.roll-history {
+    padding: 10px;
+    border: 1px solid #0ff;
+    margin: 10px;
+}
+
+.table {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #111;
+    color: #0ff;
+    border: 1px solid #0ff;
+}
+
+.roll {
+    background: red;
+    color: white;
+}
+
+.chip-tray {
+    margin-top: 10px;
+}
